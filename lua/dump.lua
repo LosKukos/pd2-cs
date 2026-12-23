@@ -23,8 +23,8 @@ function M.run(mod_path)
 		seen[id] = true
 	end
 
-	for id in ids:lines() do
-		id = id:gsub("%s+$", "")
+	for line in ids:lines() do
+		local id = line:gsub("%s+$", "")
 		add(id)
 		add(id .. "_desc")
 		add(id .. "_help")
