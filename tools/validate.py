@@ -6,6 +6,7 @@ from pathlib import Path
 
 root = Path(__file__).resolve().parent.parent
 errors = []
+DIACRITICS = set("áčďéěíňóřšťúůýžÁČĎÉĚÍŇÓŘŠŤÚŮÝŽ")
 seen = {}
 
 
@@ -33,6 +34,8 @@ for path in sorted((root / "loc").glob("*.json")):
     for key, value in data.items():
         if not isinstance(value, str):
             errors.append(f"{path.name}: {key} is not a string")
+        elif DIACRITICS & set(value):
+            errors.append(f"{path.name}: {key} has diacritics, the game font cannot show them")
         if key in seen:
             errors.append(f"{key} is in both {seen[key]} and {path.name}")
         seen[key] = path.name

@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -18,8 +18,20 @@ jobs:
       - name: Assemble mod folder
         run: |
           mkdir -p dist/pd2-cs
-          cp -r mod.txt lua loc dist/pd2-cs/
+          cp -r mod.txt lua loc data dump dist/pd2-cs/
       - uses: actions/upload-artifact@v4
         with:
           name: pd2-cs
           path: dist
+      - name: Publish release
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(python3 -c 'import json; print(json.load(open("mod.txt"))["version"])')
+          (cd dist && zip -qr ../pd2-cs.zip pd2-cs)
+          if gh release view "v$version" >/dev/null 2>&1; then
+            echo "v$version already released, bump the version in mod.txt"
+          else
+            gh release create "v$version" pd2-cs.zip --target "$GITHUB_SHA" --title "v$version" --notes "Extract into PAYDAY 2/mods/."
+          fi
