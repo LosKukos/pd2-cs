@@ -18,7 +18,7 @@ jobs:
       - name: Assemble mod folder
         run: |
           mkdir -p dist/pd2-cs
-          cp -r mod.txt lua loc data dump dist/pd2-cs/
+          cp -r mod.txt lua loc dist/pd2-cs/
       - uses: actions/upload-artifact@v4
         with:
           name: pd2-cs
