@@ -2,7 +2,7 @@
 	"name": "PAYDAY 2 Czech",
 	"description": "Unofficial Czech translation",
 	"author": "LosKukos",
-	"version": "0.11.0",
+	"version": "0.12.0",
 	"blt_version": 2,
 	"hooks": [
 		{
