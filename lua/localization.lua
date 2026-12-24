@@ -1,5 +1,5 @@
 local mod_path = ModPath
-local files = { "menu.json", "skills.json", "inventory.json", "descriptions.json", "subtitles.json" }
+local files = { "menu.json", "skills.json", "inventory.json", "descriptions.json", "hud.json", "subtitles.json" }
 
 Hooks:Add("LocalizationManagerPostInit", "PD2CzechLocalization", function(loc)
 	for _, name in ipairs(files) do
