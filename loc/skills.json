@@ -753,5 +753,8 @@
 	"menu_deckall_6_short": "Odemkne tasku s vestou. Muzes s ni behem loupeze vymenit vestu.$NL;$NL;Zvysi sber munice na ##$multiperk;## bezne hodnoty.",
 	"menu_deckall_8_desc": "Zpusobujes o ##$multiperk;## vetsi poskozeni. Neplati pro utoky na blizko, vrhaci zbrane, granatomety a raketomety.$NL;$NL;Zrychli pouzivani doctor bagu o ##$multiperk2;##.",
 	"menu_deckall_8_short": "Zpusobujes o ##$multiperk;## vetsi poskozeni. Neplati pro utoky na blizko, vrhaci zbrane, granatomety a raketomety.$NL;$NL;Zrychli pouzivani doctor bagu o ##$multiperk2;##.",
-	"bm_equipment_spy_camera_desc": "Spy Camera pouzijes podrzenim $BTN_USE_ITEM;. Po polozeni ji muzes zase sebrat podrzenim $BTN_INTERACT;. Kameru muzes pouzivat ty i tym, kdyz se na ni z dalky divate a drzite $BTN_INTERACT;.$NL;$NL;Spy Camera opakovane oznacuje strazne a nepratele. Kdyz se na ni pripojis, oznacujes cile bez prodlevy.$NL;$NL;Spy Camera je prenosne nahravaci zarizeni, ktere spioni nosi, aby ziskali informace a meli navrch."
+	"bm_equipment_spy_camera_desc": "Spy Camera pouzijes podrzenim $BTN_USE_ITEM;. Po polozeni ji muzes zase sebrat podrzenim $BTN_INTERACT;. Kameru muzes pouzivat ty i tym, kdyz se na ni z dalky divate a drzite $BTN_INTERACT;.$NL;$NL;Spy Camera opakovane oznacuje strazne a nepratele. Kdyz se na ni pripojis, oznacujes cile bez prodlevy.$NL;$NL;Spy Camera je prenosne nahravaci zarizeni, ktere spioni nosi, aby ziskali informace a meli navrch.",
+	"bm_grenade_laser_watch_desc": "Tady mame hodinky s uhledne zabudovanym prenosnym rezacim laserem. Uzitecne a nenapadne, proriznou zamky i vyztuzenou ocel skoro jako nic. Pozor na omezenou baterii.$NL;...A samozrejme jsou vodotesne.$NL;$NL;-G",
+	"bm_grenade_impact_grenade_desc": "Vybusnina na hazeni, ktera vybuchne pri dopadu na nepritele nebo povrch.",
+	"bm_grenade_impact_desc": "Vybusnina na hazeni, ktera vybuchne pri dopadu na nepritele nebo povrch."
 }
