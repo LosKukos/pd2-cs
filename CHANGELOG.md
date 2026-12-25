@@ -2,6 +2,10 @@
 
 Every version has an entry here. The entry becomes the release notes.
 
+## 0.41.0 - 2026-12-25
+
+- Side jobs and challenges.
+
 ## 0.40.0 - 2026-12-25
 
 - Preplanning: locations, plans and controls.
