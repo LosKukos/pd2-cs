@@ -2,6 +2,10 @@
 
 Every version has an entry here. The entry becomes the release notes.
 
+## 0.40.0 - 2026-12-25
+
+- Preplanning: locations, plans and controls.
+
 ## 0.39.0 - 2026-12-25
 
 - Trophies, side jobs and the end-of-heist money summary.
