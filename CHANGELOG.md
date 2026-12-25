@@ -1,0 +1,33 @@
+# Changelog
+
+Every version has an entry here. The entry becomes the release notes.
+
+## 0.39.0 - 2026-12-25
+
+- Trophies, side jobs and the end-of-heist money summary.
+
+## 0.33.0 to 0.38.0 - 2026-12-25
+
+- Main menu and settings, older skill descriptions, Infamy, Holdout, mutators.
+
+## 0.30.0 to 0.32.0 - 2026-12-25
+
+- System dialogs (saving, lobbies, invites, errors) and safe house assignments.
+
+## 0.29.0 - 2026-12-25
+
+- Preplanning and heist assets.
+
+## 0.17.0 to 0.28.0 - 2026-12-25
+
+- Heist briefings, contact descriptions, long objectives and remaining HUD texts.
+
+## 0.13.0 to 0.16.0 - 2026-12-24
+
+- HUD: prompts, hints, police assault, drills, objectives, camera names.
+- Loading screen tips.
+
+## Before 0.13.0 - 2026-12-23 to 2026-12-24
+
+- Mod skeleton and automatic releases.
+- Skills, perk decks, inventory, item descriptions, main menu basics, achievements.

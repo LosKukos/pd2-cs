@@ -1,0 +1,14 @@
+name: Translation problem
+description: Wrong, odd or cut-off Czech text
+labels: [translation]
+body:
+  - type: textarea
+    attributes:
+      label: What is wrong
+      description: Where in the game you saw it and what it says. A screenshot helps a lot.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Mod version
+      description: From the release you downloaded, e.g. 0.39.0

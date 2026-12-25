@@ -1,1 +1,3 @@
 dump/*.json
+.work/
+__pycache__/

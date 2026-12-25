@@ -17,7 +17,9 @@ def no_duplicates(pairs):
     return dict(pairs)
 
 
-json.loads((root / "mod.txt").read_text(encoding="utf-8"))
+version = json.loads((root / "mod.txt").read_text(encoding="utf-8"))["version"]
+if f"## {version} " not in (root / "CHANGELOG.md").read_text(encoding="utf-8"):
+    errors.append(f"CHANGELOG.md has no entry for version {version}")
 
 lua = (root / "lua/localization.lua").read_text(encoding="utf-8")
 listed = set(re.findall(r'"([\w-]+\.json)"', lua))
