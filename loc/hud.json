@@ -5317,5 +5317,12 @@
 	"hud_heist_vit_9": "Nekde v Ovalne pracovne by mel byt skryty sejf. Najdi ho!",
 	"hud_heist_wwh_01": "Locke nas prodal. Obchod byl podvod a vsude jsou SWAT! Odraz prepadeni!",
 	"hud_heist_wwh_02": "Vypada to, ze Locke prodal i Butcher. Osvobod jeji lidi, at se muzeme svezt tou lodi.",
-	"hud_heist_wwh_03": "K osvobozeni kapitana lodi potrebujeme pilu. Vezmi ji"
+	"hud_heist_wwh_03": "K osvobozeni kapitana lodi potrebujeme pilu. Vezmi ji",
+	"hud_heist_wwh_04": "Kapitana drzi za zamcenymi garazovymi vraty. Rozriznete je a osvobod ho.",
+	"hud_heist_wwh_04b": "Kapitan ti da dalsi pokyny, az dojde k lodi. Pockej na nej",
+	"hud_heist_wwh_05a": "Lod potrebuje vic paliva, aby se dostala do mezinarodnich vod. Natahni hadici od nadrze k lodi, at muzeme zacit cerpat palivo.",
+	"hud_heist_wwh_05ab": "Hadice je pripojena. Ted spust cerpadlo a zacni.",
+	"hud_heist_wwh_05b": "Bran nadrz a cerpadlo. Nedovol SWAT je prerusit.",
+	"hud_heist_wwh_05c": "Sundej lana, ktera drzi lod na miste, a odpoj od lodi hadici.",
+	"hud_heist_wwh_06b": "Odstran lodni mustky a zabran nepratelum dostat se na lod. Nemuzeme odplout, dokud na lodi nebudou zadni SWAT."
 }
