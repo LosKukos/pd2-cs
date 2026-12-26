@@ -2,6 +2,10 @@
 
 Every version has an entry here. The entry becomes the release notes.
 
+## 0.52.1 - 2026-12-26
+
+- Sjednocene sklonovani slova heist
+
 ## 0.52.0 - 2026-12-26
 
 - Vsechny popisy achievementu cesky
