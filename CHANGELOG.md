@@ -2,6 +2,10 @@
 
 Every version has an entry here. The entry becomes the release notes.
 
+## 0.49.0 - 2026-12-26
+
+- Pribehove dialogy, Crime.net zpravy a zbytek textu v menu
+
 ## 0.48.0 - 2026-12-26
 
 - Popisy DLC, aktualizaci a oznameni v menu
