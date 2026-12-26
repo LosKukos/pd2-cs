@@ -2,6 +2,10 @@
 
 Every version has an entry here. The entry becomes the release notes.
 
+## 0.51.0 - 2026-12-26
+
+- Popisy vetsiny achievementu cesky
+
 ## 0.50.1 - 2026-12-26
 
 - Opravene sablony achievementu o zabijeni
