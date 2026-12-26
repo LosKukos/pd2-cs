@@ -23,6 +23,7 @@ A push to `main` with a new version builds the zip and publishes the release.
 - Informal address ("Stiskni", "Potrebujes").
 - Keep placeholders (`$NL;`, `$BTN_INTERACT;`, `##$basic;##`) exactly as in the original.
 - Keep button and label texts short, long ones may not fit.
+- Heist, job, day and escape titles always stay English (`Jewelry Store`, `Bank Heist: Cash`), including their headline variants (`*_hl`). Plain sentences about a place may be Czech.
 
 ## Glossary
 

@@ -2,6 +2,10 @@
 
 Every version has an entry here. The entry becomes the release notes.
 
+## 0.41.1 - 2026-12-25
+
+- Heist and mission titles are back in English.
+
 ## 0.41.0 - 2026-12-25
 
 - Side jobs and challenges.
