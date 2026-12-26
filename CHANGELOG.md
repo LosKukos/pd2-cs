@@ -2,6 +2,10 @@
 
 Every version has an entry here. The entry becomes the release notes.
 
+## 0.55.0 - 2026-12-26
+
+- Titulky: bankovni heisty (Bank Heist, First World Bank)
+
 ## 0.54.0 - 2026-12-26
 
 - Titulky: Jewelry Store, Four Stores, Mallcrasher, Nightclub, Ukrainian Job
