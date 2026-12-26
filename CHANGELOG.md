@@ -2,6 +2,10 @@
 
 Every version has an entry here. The entry becomes the release notes.
 
+## 0.57.0 - 2026-12-26
+
+- Titulky: Election Day, Framing Frame, Firestarter (cast)
+
 ## 0.56.0 - 2026-12-26
 
 - Titulky: Rats, Watchdogs, Big Oil, Election Day (cast)
