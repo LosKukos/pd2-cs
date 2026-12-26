@@ -2,6 +2,10 @@
 
 Every version has an entry here. The entry becomes the release notes.
 
+## 0.60.0 - 2026-12-26
+
+- Titulky: Watchdogs a dalsi
+
 ## 0.59.0 - 2026-12-26
 
 - Titulky: Firestarter, Framing Frame, Rats, Watchdogs (dalsi cast)
