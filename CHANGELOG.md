@@ -2,6 +2,10 @@
 
 Every version has an entry here. The entry becomes the release notes.
 
+## 0.62.0 - 2026-12-26
+
+- Titulky: GO Bank a serazovaci nadrazi (Murkywater)
+
 ## 0.61.0 - 2026-12-26
 
 - Titulky: Car Shop, GO Bank a briefingy od The Elephant
