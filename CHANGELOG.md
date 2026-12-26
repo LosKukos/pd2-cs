@@ -2,6 +2,10 @@
 
 Every version has an entry here. The entry becomes the release notes.
 
+## 0.61.0 - 2026-12-26
+
+- Titulky: Car Shop, GO Bank a briefingy od The Elephant
+
 ## 0.60.0 - 2026-12-26
 
 - Titulky: Watchdogs a dalsi
