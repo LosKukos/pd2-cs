@@ -2,6 +2,10 @@
 
 Every version has an entry here. The entry becomes the release notes.
 
+## 0.58.1 - 2026-12-26
+
+- Doplneny titulky Watchdogs, Firestarter a Framing Frame (ve verzi 0.58.0 omylem chybely)
+
 ## 0.58.0 - 2026-12-26
 
 - Titulky: Watchdogs, Firestarter, Framing Frame
