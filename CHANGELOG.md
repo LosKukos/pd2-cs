@@ -2,6 +2,10 @@
 
 Every version has an entry here. The entry becomes the release notes.
 
+## 0.48.0 - 2026-12-26
+
+- Popisy DLC, aktualizaci a oznameni v menu
+
 ## 0.47.0 - 2026-12-26
 
 - Safehouse, Crime Spree, vanocni a vyrocni eventy v menu
