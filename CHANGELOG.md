@@ -2,6 +2,10 @@
 
 Every version has an entry here. The entry becomes the release notes.
 
+## 0.56.0 - 2026-12-26
+
+- Titulky: Rats, Watchdogs, Big Oil, Election Day (cast)
+
 ## 0.55.0 - 2026-12-26
 
 - Titulky: bankovni heisty (Bank Heist, First World Bank)
