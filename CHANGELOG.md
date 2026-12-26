@@ -2,6 +2,10 @@
 
 Every version has an entry here. The entry becomes the release notes.
 
+## 0.58.0 - 2026-12-26
+
+- Titulky: Watchdogs, Firestarter, Framing Frame
+
 ## 0.57.0 - 2026-12-26
 
 - Titulky: Election Day, Framing Frame, Firestarter (cast)
