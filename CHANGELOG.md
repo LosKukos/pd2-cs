@@ -2,6 +2,10 @@
 
 Every version has an entry here. The entry becomes the release notes.
 
+## 0.63.0 - 2026-12-26
+
+- Titulky: Jewelry Store, Shadow Raid, Meltdown, serazovaci nadrazi
+
 ## 0.62.0 - 2026-12-26
 
 - Titulky: GO Bank a serazovaci nadrazi (Murkywater)
