@@ -2,6 +2,10 @@
 
 Every version has an entry here. The entry becomes the release notes.
 
+## 0.43.0 - 2026-12-25
+
+- Item descriptions: about 280 more masks and items.
+
 ## 0.42.0 - 2026-12-25
 
 - Item descriptions: unlock hints and about 270 mask and item descriptions.
