@@ -2,6 +2,10 @@
 
 Every version has an entry here. The entry becomes the release notes.
 
+## 0.50.0 - 2026-12-26
+
+- Popisy achievementu (cast): obtiznosti, odmeny, Holdout
+
 ## 0.49.0 - 2026-12-26
 
 - Pribehove dialogy, Crime.net zpravy a zbytek textu v menu
