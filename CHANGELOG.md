@@ -2,6 +2,10 @@
 
 Every version has an entry here. The entry becomes the release notes.
 
+## 0.47.0 - 2026-12-26
+
+- Safehouse, Crime Spree, vanocni a vyrocni eventy v menu
+
 ## 0.46.0 - 2026-12-25
 
 - Item descriptions finished: weapon, mask and outfit texts.
