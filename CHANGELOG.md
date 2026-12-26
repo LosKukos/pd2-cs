@@ -2,6 +2,10 @@
 
 Every version has an entry here. The entry becomes the release notes.
 
+## 0.46.0 - 2026-12-25
+
+- Item descriptions finished: weapon, mask and outfit texts.
+
 ## 0.45.0 - 2026-12-25
 
 - Item descriptions: outfits and weapon mods (about 280 texts).
