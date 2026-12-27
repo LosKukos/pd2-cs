@@ -17,6 +17,11 @@ A new file in `loc/` must also be added to the list in `lua/localization.lua`.
 Bump `version` in `mod.txt` and add an entry to `CHANGELOG.md`.
 A push to `main` with a new version builds the zip and publishes the release.
 
+## Priority
+
+Menus, inventory and skills first, missions later, VR texts last.
+Translate without subagents, they use up the usage limit too fast.
+
 ## Style
 
 - No diacritics.
